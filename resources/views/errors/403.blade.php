@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Akses ditolak | TemuEdu</title>
+  <link rel="icon" type="image/png" href="{{ asset('img/logo-temuedu.png') }}">
+  <link rel="apple-touch-icon" href="{{ asset('img/logo-temuedu.png') }}">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Jost:wght@700;800&display=swap" rel="stylesheet">
   <style>
     body { margin:0; min-height:100vh; display:grid; place-items:center; background:#f7f4fb; font-family:"DM Sans",sans-serif; color:#29283a; }

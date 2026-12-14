@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Temu Edu - platform konsultasi tugas dan materi perkuliahan bersama tutor dari Fakultas Ekonomi dan Bisnis.">
   <title>Temu Edu — Belajar Jadi Lebih Mudah</title>
+  <link rel="icon" type="image/png" href="{{ asset('img/logo-temuedu.png') }}">
+  <link rel="apple-touch-icon" href="{{ asset('img/logo-temuedu.png') }}">
 
   <!-- Bootstrap -->
   <link rel="stylesheet" href="{{ asset('bootstrap/css/bootstrap.min.css') }}">
